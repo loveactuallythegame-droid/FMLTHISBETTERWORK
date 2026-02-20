@@ -1,0 +1,94 @@
+{
+  "expo": {
+    "name": "Love Actually - The Game",
+    "slug": "lovetrae",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "scheme": "lovetrae",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "backgroundColor": "#0f0a0c",
+    "primaryColor": "#db147c",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-font",
+        {
+          "fonts": [
+            "./assets/fonts/BarbieDream-Regular.ttf"
+          ]
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "backgroundColor": "#0f0a0c",
+          "imageWidth": 200
+        }
+      ],
+      [
+        "@sentry/react-native",
+        {
+          "enableInExpoDevelopment": false
+        }
+      ],
+      [
+        "@stripe/stripe-react-native",
+        {
+          "merchantIdentifier": "merchant.com.lovetrae.app",
+          "enableGooglePay": true,
+          "enableApplePay": true
+        }
+      ]
+    ],
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0f0a0c"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.tabva.lovetrae",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app uses the camera to capture photos for profile pictures and game activities.",
+        "NSPhotoLibraryUsageDescription": "This app accesses your photo library to select profile pictures and share game moments.",
+        "UIRequiresFullScreen": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0f0a0c"
+      },
+      "package": "com.tabva.lovetrae",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "VIBRATE"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": ""
+        }
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "experiments": {
+      "typedRoutes": true,
+      "tsconfigPaths": true
+    }
+  }
+}
